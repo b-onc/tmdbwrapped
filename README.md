@@ -74,3 +74,9 @@ The repo ships with a workflow (`.github/workflows/deploy.yml`) that builds and 
 ## Disclaimer
 
 This product uses the TMDb API but is not endorsed or certified by TMDb.
+
+---
+
+## License
+
+[MIT](LICENSE)
